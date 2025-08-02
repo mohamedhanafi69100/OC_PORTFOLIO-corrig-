@@ -1,0 +1,95 @@
+@use "../../sass/variables.scss" as *;
+
+.contenairContactForm {
+  width: 40%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 6px #212529;
+  
+  border-radius: 10px;
+  font-weight: bold;
+  background-color:white;
+
+  h1{
+    color: white;
+  }
+
+  span{
+    color: white;
+  }
+
+  img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; // Rend la photo en cercle
+    object-fit: cover; // Évite la déformation
+    transition:
+      transform 0.3s ease-in-out,
+      box-shadow 0.3s ease-in-out; // Animation fluide
+
+    &:hover {
+      transform: scale(1.1); // Zoom léger au survol
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); // Ombre subtile pour effet dynamique
+    }
+  }
+}
+
+.monText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  span {
+    margin-top: 10px;
+    color: black;
+
+  }
+}
+
+.fa-phone {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 15px;
+
+  span {
+    font-weight: bold;
+  }
+}
+
+.ButtonEnvoyer {
+  button {
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: $background-dark;
+    color: $text-light;
+    font-weight: bold;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(33, 33, 33, 0.924);
+    transition: all 0.4s ease-in-out;
+  }
+
+  button:hover {
+    background-color: $secondary-color;
+    transform: translateY(-9px);
+    filter: brightness(100%);
+    box-shadow: 0 4px 6px rgba(33, 33, 33, 0.924);
+  }
+}
+
+@media (max-width: 720px) {
+  .contenairContactForm {
+    height: 520px;
+    width: 90%;
+  }
+  .contenairContactForm img {
+    width: 220px;
+    height: 220px;
+  }
+}
